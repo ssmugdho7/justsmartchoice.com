@@ -1,6 +1,4 @@
 # Credentials and host-specific configuration
-.env
-.env.*
 .user.ini*
 php.ini
 *config.json
@@ -56,6 +54,14 @@ _reports/
 *.sqlite-*
 # Existing browser-map files with embedded API credentials
 /inhold/contacts.html
-/sections-library/google-maps.html
 # Internal tools contain hard-coded access details and runtime databases
 /dev-tools/
+
+# CMS runtime data & private credentials
+/cms-data/drafts/
+/cms-data/backups/
+/cms-data/leads.json
+/cms-data/users.json
+.deployment.lock
+config.bat
+node_modules
