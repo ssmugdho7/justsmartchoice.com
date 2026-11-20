@@ -1,6 +1,4 @@
 # Credentials and host-specific configuration
-.env
-.env.*
 .user.ini*
 php.ini
 *config.json
@@ -67,3 +65,5 @@ _reports/
 /cms-data/users.json
 /cms-data/login_attempts.json
 .deployment.lock
+config.bat
+node_modules
